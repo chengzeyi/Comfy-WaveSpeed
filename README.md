@@ -118,6 +118,11 @@ these models on in the first place, the same model families are available on
 - [Video generator](https://wavespeed.ai/video-generator?utm_source=github&utm_medium=readme&utm_campaign=Comfy-WaveSpeed) — Seedance, Wan, Kling, Veo and more
 - [Full model catalog](https://wavespeed.ai/models?utm_source=github&utm_medium=readme&utm_campaign=Comfy-WaveSpeed)
 
+**Workflows without a node graph or a GPU:**
+
+- [WaveSpeed Desktop](https://wavespeed.ai/desktop?utm_source=github&utm_medium=readme&utm_campaign=Comfy-WaveSpeed) — a free app for Windows, macOS and Linux that chains these models into visual workflows and saves every result to a folder on your computer
+- [WaveSpeedAI and ComfyUI compared](https://wavespeed.ai/comfyui-alternative?utm_source=github&utm_medium=readme&utm_campaign=Comfy-WaveSpeed)
+
 **Popular endpoints:**
 
 | Model | Page |
